@@ -1,10 +1,10 @@
 # File types used in the DC19 project #
 
-  * [BOSSXML](BOSSXML.md)
-  * [CMSSDescriptiveMetadata](CMSSDescriptiveMetadata.md)
-  * [SurfaceLabXML](SurfaceLabXML.md)
-  * [SurfaceLabITMFile](SurfaceLabITMFile.md)
-  * [KratosVisionDataset](KratosVisionDataset.md)
-  * [VAMASXML](VAMASXML.md)
-  * [RIFCS](RIFCS.md)
-  * [FOXML](FOXML.md)
+  * [BOSSXML](BOSSXML)
+  * [CMSSDescriptiveMetadata](CMSSDescriptiveMetadata)
+  * [SurfaceLabXML](SurfaceLabXML)
+  * [SurfaceLabITMFile](SurfaceLabITMFile)
+  * [KratosVisionDataset](KratosVisionDataset)
+  * [VAMASXML](VAMASXML)
+  * [RIFCS](RIFCS)
+  * [FOXML](FOXML)

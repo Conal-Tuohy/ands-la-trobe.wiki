@@ -15,4 +15,4 @@ RewriteRule ^/search/(dataset|person|group|project)/$ /fedora/search?pid=true&la
 RewriteRule ^/search/(dataset|person|group|project)/(.*) /fedora/search?pid=true&label=true&state=true&ownerId=true&cDate=true&mDate=true&dcmDate=true&title=true&creator=true&subject=true&description=true&publisher=true&contributor=true&date=true&format=true&identifier=true&source=true&language=true&relation=true&coverage=true&rights=true&terms=&query=title\~$2+type\~$1&maxResults=100&xml=true [P]
 ```
 
-This search service is used by the [XForms](XForms.md) user interface to populate drop-down lists of related entities.
+This search service is used by the [XForms](XForms) user interface to populate drop-down lists of related entities.

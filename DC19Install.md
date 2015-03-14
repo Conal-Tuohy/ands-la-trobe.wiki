@@ -36,13 +36,13 @@ The directory structure must mirror the following and be fully writable to the o
 
 The following guides will assist in setting up the CMSS system. Note that the path /home/fedora-user/ is assumed to be the base path.
 
-  1. follow the [FedoraInstall guide](FedoraInstall.md).
-  1. follow the [SWORD install guide](SWORD.md).
-  1. follow the [SolrInstall guide](SolrInstall.md).
-  1. follow the [Calabash guide](Calabash.md).
-  1. follow the [jOAI guide](jOAI.md).
-  1. follow the [XForms install guide](DC19XFormsInstall.md).
+  1. follow the [FedoraInstall guide](FedoraInstall).
+  1. follow the [SWORD install guide](SWORD).
+  1. follow the [SolrInstall guide](SolrInstall).
+  1. follow the [Calabash guide](Calabash).
+  1. follow the [jOAI guide](jOAI).
+  1. follow the [XForms install guide](DC19XFormsInstall).
 
 On the data capture machine:
 
-  1. follow the [SWORD Client Install guide](SWORDClientInstall.md)
+  1. follow the [SWORD Client Install guide](SWORDClientInstall)

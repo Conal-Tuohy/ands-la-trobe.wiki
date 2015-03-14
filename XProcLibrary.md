@@ -1,6 +1,6 @@
 # XProc Library #
 
-The DC19 project uses [XProc](XProc.md) scripts to automate data flow. These scripts make use of a shared library of common XProc steps:
+The DC19 project uses [XProc](XProc) scripts to automate data flow. These scripts make use of a shared library of common XProc steps:
 
 http://ands-la-trobe.googlecode.com/svn/trunk/pipelines/xproc/library.xpl
 
@@ -25,7 +25,7 @@ Sender
 
 ## lib:check-embargo ##
 
-Checks a [FOXML](FOXML.md) record to see whether the record can be published or whether on the contrary the record must remain embargoed. If the record is embargoed, the step throws an exception.
+Checks a [FOXML](FOXML) record to see whether the record can be published or whether on the contrary the record must remain embargoed. If the record is embargoed, the step throws an exception.
 
 ## lib:fedora-create-object ##
 

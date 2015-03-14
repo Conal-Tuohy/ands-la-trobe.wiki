@@ -12,4 +12,4 @@ The XProc scripts are within the [xproc](http://code.google.com/p/ands-la-trobe/
 
 ## Implementation ##
 
-We are using [XML Calabash](http://xmlcalabash.com/) as our XProc interpreter. See the [Calabash](Calabash.md) page on this wiki for details of installation.
+We are using [XML Calabash](http://xmlcalabash.com/) as our XProc interpreter. See the [Calabash](Calabash) page on this wiki for details of installation.
