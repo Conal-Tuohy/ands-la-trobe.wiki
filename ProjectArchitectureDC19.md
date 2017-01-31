@@ -1,5 +1,5 @@
 # Components #
-![http://ands-la-trobe.googlecode.com/svn/trunk/dc19-docs/images/dc19-architecture-diagram.png](http://ands-la-trobe.googlecode.com/svn/trunk/dc19-docs/images/dc19-architecture-diagram.png)
+![Architecture Diagram](https://github.com/Conal-Tuohy/ands-la-trobe/blob/master/dc19-docs/images/dc19-architecture-diagram.png)
 
 # Introduction #
 
